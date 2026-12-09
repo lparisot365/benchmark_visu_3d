@@ -55,3 +55,16 @@ MapLibre GL JS propose également des fonctionnalités de visualisation 3D, nota
 
 Il existe une bibliothèque complémentaire appelée **MapLibre Native**, destinée à intégrer des cartes interactives dans des applications mobiles, desktop ou des systèmes embarqués.
 
+
+
+
+# Installation dans le site
+
+## CSS
+Pour le CSS directement depuis le site web
+
+<link
+    href="https://unpkg.com/maplibre-gl@5.6.2/dist/maplibre-gl.css"
+    rel="stylesheet"
+/>  <!-- AJOUT MALIBRE-->
+

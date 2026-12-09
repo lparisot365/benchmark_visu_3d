@@ -9,29 +9,19 @@ Elle fait le lien egalement avec les differentes source externe que va utiliser 
 <html lang="fr">      <!-- Defini la langue de notre page ici en Français -->
   <head>
     <meta charset="utf-8">              <!-- Defini l'alphabet et les caracteres qu el'on peut utilisé -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  <!-- AJOUT MALIBRE-->
+
     <title>Antipode MapLIBRE</title>    <!-- Defini le titre de notre projet, visible dans son onglet -->
 
-  
+<link
+    href="https://unpkg.com/maplibre-gl@5.6.2/dist/maplibre-gl.css"
+    rel="stylesheet"
+/>  <!-- AJOUT MALIBRE CSS-->
 
-<link rel="stylesheet" type="text/css" href=?????>     <!-- Importation de la charte graphique spécifique à leaflet -->
-<link rel="stylesheet" href=???
-integrity=???
-crossorigin=???/>
+<!-- AJOUT MALIBRE JS-->
 
-<script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.9.1/jquery.min.js"></script> <!-- Pour pouvoir faire une requete ajax -->
-
-
-<script type="text/javascript" src="src/source.js"></script>    <!-- Importation des sources externe (pour choisir les differenes types de carte) groupée en 1 seul dossier source  -->
-
-
-<link rel="stylesheet" type="text/css" href=??????/> <!-- Importation de la source pour ce deplacer sans la souris avec des fléches sur la carte -->
-
-<script type="text/javascript" src=???></script>
-
-<link rel="stylesheet" type="text/css" href=???/> <!-- Importation de la source pour zoomer sur la carte avec un outils directement sur la carte -->
-
-
-<script type="text/javascript" src=???></script> 
+<script type="text/javascript" src="https://unpkg.com/maplibre-gl@5.6.2/dist/maplibre-gl.js"></script>    <!-- Importation des sources externe (pour choisir les differenes types de carte) groupée en 1 seul dossier source  -->
 
 
 <link rel="stylesheet" href="map.css">   <!-- Importation de notre propre charte graphique -->
@@ -75,5 +65,3 @@ crossorigin=???/>
 
 
 </html>
-
- <!-- Fin de la page HTML -->
